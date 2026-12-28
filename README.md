@@ -19,7 +19,7 @@
 ## Libraries
 
 - [ggau](https://github.com/ggstaxx/ggau) - Audio playback, recording and voice calls.
-- [ggpdf](https://github.com/abiriadev/ggpdf) - PDF rendering, text search and viewer widgets.
+- [ggpdf](https://github.com/ggstaxx/ggpdf) - PDF rendering, text search and viewer widgets.
 - [ggvrm](https://github.com/ironpark/vrmx/tree/main/ggvrm) - VRM avatar renderer and interactive widget.
 - [gglottie](https://github.com/ggstaxx/gglottie) - Lottie animations for GGUI.
 
