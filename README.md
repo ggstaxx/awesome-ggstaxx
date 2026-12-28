@@ -38,6 +38,7 @@
 - [webjjonku](https://github.com/gosuda/webjjonku) - Local MCP server for web chat clients, with a desktop control panel.
 - [ggdiko](https://github.com/abiriadev/ggdiko) - Discord client.
 - [Zapp](https://github.com/ironpark/zapp) - Packaging, signing and notarization tool for macOS apps, with a desktop editor.
+- [vega](https://github.com/abiriadev/vega) - Desktop music player.
 
 ## Learning
 
