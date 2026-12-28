@@ -1,4 +1,4 @@
-# Awesome Ggstaxx [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome ggstaxx [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Libraries, tools and applications built around [ggui](https://github.com/ironpark/ggui), a GPU-rendered GUI framework for Go without cgo.
 
