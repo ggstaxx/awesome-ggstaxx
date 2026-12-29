@@ -23,6 +23,7 @@
 - [ggpdf](https://github.com/ggstaxx/ggpdf) - PDF rendering, text search and viewer widgets.
 - [ggvrm](https://github.com/ironpark/vrmx/tree/main/ggvrm) - VRM avatar renderer and interactive widget.
 - [gglottie](https://github.com/ggstaxx/gglottie) - Lottie animations for GGUI.
+- [ggtex](https://github.com/ggstaxx/ggtex) - TeX mathematics typesetting and formula widgets.
 
 ## Icons and Fonts
 
