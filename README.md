@@ -21,6 +21,7 @@
 - [ggau](https://github.com/ggstaxx/ggau) - Audio playback, recording and voice calls.
 - [ggvd](https://github.com/ggstaxx/ggvd) - Screen capture and real-time video.
 - [ggpdf](https://github.com/ggstaxx/ggpdf) - PDF rendering, text search and viewer widgets.
+- [ggcode](https://github.com/ggstaxx/ggcode) - Code widgets syntax highlighting for ggui.
 - [ggvrm](https://github.com/ironpark/vrmx/tree/main/ggvrm) - VRM avatar renderer and interactive widget.
 - [gglottie](https://github.com/ggstaxx/gglottie) - Lottie animations for GGUI.
 - [ggtex](https://github.com/ggstaxx/ggtex) - TeX mathematics typesetting and formula widgets.
