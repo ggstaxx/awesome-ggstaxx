@@ -13,8 +13,8 @@
 ## Core
 
 - [ggui](https://github.com/ironpark/ggui) - Reactive GUI framework with composable widgets, themes and a command for building and releasing apps.
-- [ggwd](https://github.com/ironpark/ggwd) - Window system that delivers input, frames and native platform hooks as events.
-- [ggfx](https://github.com/ironpark/ggfx) - GPU renderer for images, vectors and WGSL shaders.
+- [ggwd](https://github.com/ggstaxx/ggwd) - Window system that delivers input, frames and native platform hooks as events.
+- [ggfx](https://github.com/ggstaxx/ggfx) - GPU renderer for images, vectors and WGSL shaders.
 
 ## Libraries
 
